@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import questions from '../src/data/questions.json';
+import explanations from '../src/data/explanations.json';
 import { TOPICS } from '../src/engine';
 
 const verifiedAnswers: Record<string, string> = {
@@ -18,6 +19,13 @@ const verifiedAnswers: Record<string, string> = {
 };
 
 describe('question bank', () => {
+  it('has a draft explanation for each question', () => {
+    expect(Object.keys(explanations).sort()).toEqual(questions.map((question) => question.id).sort());
+    for (const explanation of Object.values(explanations)) {
+      expect(explanation.trim().length).toBeGreaterThan(0);
+    }
+  });
+
   it('has unique, complete questions with independently checked answer keys', () => {
     expect(new Set(questions.map((question) => question.id)).size).toBe(questions.length);
     expect(Object.keys(verifiedAnswers).sort()).toEqual(questions.map((question) => question.id).sort());

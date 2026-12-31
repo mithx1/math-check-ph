@@ -1,8 +1,10 @@
 # Math Check PH
 
-A short math check-in for students in Grades 6–8 in the Philippines. It suggests a topic to practice, but **is not a validated assessment or a grade**. All 36 original questions are unreviewed and have not yet been matched to DepEd MATATAG competencies. A teacher must check them before a pilot.
+A short math check-in for students in Grades 6–8 in the Philippines. It suggests a topic to practice, but **is not a validated assessment or a grade**. All 36 original questions and their explanations are drafts, unreviewed and not yet matched to DepEd MATATAG competencies. A teacher must check them before a pilot.
 
 The app runs in the browser without sign-in, a server, or saved answers. Leaving or refreshing the page clears the current check. Because this site is public, anyone can see its questions and answers. It is a proof of concept, not a secure test.
+
+After a check-in, learners can review draft step-by-step explanations, practice any topic at their starting grade without changing their results, and print or save the results using the browser's print dialog. Practice reuses the question bank. The interface can be switched between English and Filipino; questions, answer choices, and explanations remain in English. A printed or saved copy is kept wherever the user chooses.
 
 ## Run on your computer
 
